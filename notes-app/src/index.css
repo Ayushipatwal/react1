@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+/* *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.765);
+  color :white;
+}
+input,textarea{
+  margin: 10px;
+  font-size: 15px;
+  padding: 10px 20px;
+  border :1px solid blue;
+} */
