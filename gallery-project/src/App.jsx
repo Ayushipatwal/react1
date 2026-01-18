@@ -11,7 +11,7 @@ function App() {
       `https://picsum.photos/v2/list?page=${index}&limit=4"`
     );
     setData(response.data);
-    console.log(response.data);
+    // console.log(response.data);
   };
 
   useEffect(function () {
@@ -41,7 +41,7 @@ function App() {
       <div className="flex flex-wrap gap-4 p-2 text-center">{printdata}</div>
       <div className="flex justify-center items-center gap-6 p-4">
         <button 
-        // style={{opacity: index== 1 ? 0.6 : 1 }}
+        style={{opacity: index== 1 ? 0.6 : 1 }}
         className="bg-amber-400 text-sm cursor-pointer active:scale-95 text-black rounded px-4 py-2 font-semibold"
         onClick={()=>{
           if(index>1){
